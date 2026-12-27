@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Typing Dots, Then Nothing: write one line (<=140 chars) to /output/entry.txt."""
+"""Typing Dots, Then Nothing (v2): one 89-char line to /output/entry.txt.
+
+Hope, measured by a contact-name promotion, reversed the moment the dots stop.
+"""
 
 import os
 import sys
 
 LINE = (
-    "The dots stopped, so I ate both fortune cookies I'd saved for us. "
-    "Mine said patience. Felt targeted."
+    "While he typed, I promoted him from 'Jake (Hinge)' to just 'Jake.' "
+    "Dots stopped. Demoted."
 )
 
 
